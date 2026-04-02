@@ -1,0 +1,22 @@
+{
+  "name": "my-first-agent",
+  "version": "1.0.0",
+  "description": "我的第一个 Agent 插件，用于学习 Agent 能力构建",
+  "agents": [
+    {
+      "id": "hello-agent",
+      "name": "Hello Agent",
+      "description": "一个简单的问候 Agent，能够读取文件并回复",
+      "skills": ["./skills/greeting.md"],
+      "tools": ["file-read"],
+      "commands": ["/hello", "/readfile"]
+    }
+  ],
+  "skills": [
+    {
+      "id": "greeting",
+      "file": "./skills/greeting.md",
+      "description": "问候和文件读取技能"
+    }
+  ]
+}
